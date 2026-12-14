@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notslop.duckdns.org/sitemap.xml
